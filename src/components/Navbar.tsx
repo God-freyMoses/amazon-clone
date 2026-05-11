@@ -85,7 +85,7 @@ const Navbar: React.FC<NavbarProps> = ({
                 <img
                   src={amazonLogo}
                   alt="Amazon"
-                  className="h-6 sm:h-7 w-auto object-contain"
+                  className="h-8 sm:h-9 w-auto object-contain"
                 />
               </div>
             </button>
